@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Promo Imagery Bot — Automated Promotional Screenshot Pipeline">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="52%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="16%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="84%" cy="76%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="88%" cy="18%" r="36%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="card">
+      <rect x="0" y="0" width="1200" height="360" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#dots)"/>
+    <rect width="1200" height="360" fill="url(#glowCyan)"/>
+    <rect width="1200" height="360" fill="url(#glowIndigo)"/>
+    <rect width="1200" height="360" fill="url(#glowAmber)"/>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accentBar)"/>
+
+    <!-- Right decorative fanned gallery viewports -->
+    <g transform="translate(830, 62)">
+      <!-- Back frame -->
+      <g transform="rotate(-11 130 120)">
+        <rect x="12" y="18" width="248" height="156" rx="14" fill="url(#frameGrad)" stroke="#6366F1" stroke-opacity="0.45" stroke-width="1.5"/>
+        <circle cx="32" cy="36" r="3.5" fill="#475569"/>
+        <circle cx="44" cy="36" r="3.5" fill="#475569"/>
+        <circle cx="56" cy="36" r="3.5" fill="#475569"/>
+        <rect x="28" y="54" width="216" height="102" rx="8" fill="#0B1120" stroke="#334155" stroke-width="1"/>
+      </g>
+      <!-- Mid frame -->
+      <g transform="rotate(6 150 130)">
+        <rect x="34" y="34" width="248" height="156" rx="14" fill="url(#frameGrad)" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/>
+        <circle cx="54" cy="52" r="3.5" fill="#22D3EE" fill-opacity="0.7"/>
+        <circle cx="66" cy="52" r="3.5" fill="#6366F1" fill-opacity="0.7"/>
+        <circle cx="78" cy="52" r="3.5" fill="#F59E0B" fill-opacity="0.7"/>
+        <rect x="50" y="70" width="216" height="102" rx="8" fill="#0B1120" stroke="#334155" stroke-width="1"/>
+        <!-- Mini wireframe bars -->
+        <rect x="64" y="84" width="90" height="10" rx="4" fill="#334155"/>
+        <rect x="64" y="102" width="188" height="40" rx="6" fill="#1E293B"/>
+        <rect x="64" y="150" width="56" height="10" rx="4" fill="#22D3EE" fill-opacity="0.55"/>
+        <rect x="128" y="150" width="56" height="10" rx="4" fill="#6366F1" fill-opacity="0.55"/>
+        <rect x="192" y="150" width="56" height="10" rx="4" fill="#F59E0B" fill-opacity="0.45"/>
+      </g>
+      <!-- Front aperture badge -->
+      <g transform="translate(8, 128)">
+        <circle cx="52" cy="52" r="46" fill="#0F172A" stroke="url(#accentBar)" stroke-width="2.5"/>
+        <circle cx="52" cy="52" r="28" fill="#0B1120" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="1.5"/>
+        <circle cx="52" cy="52" r="10" fill="#22D3EE" fill-opacity="0.85"/>
+        <circle cx="48" cy="48" r="3" fill="#FFFFFF" fill-opacity="0.85"/>
+        <!-- Crop ticks -->
+        <path d="M52 14 L52 24 M52 80 L52 90 M14 52 L24 52 M80 52 L90 52" stroke="#64748B" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- Left emblem mark -->
+    <g transform="translate(76, 110)">
+      <rect x="0" y="0" width="124" height="124" rx="26" fill="#0F172A" stroke="url(#accentBar)" stroke-width="2.5"/>
+      <!-- Viewfinder corner brackets -->
+      <path d="M28 46 L28 32 Q28 28 32 28 L46 28" fill="none" stroke="#22D3EE" stroke-width="4" stroke-linecap="round"/>
+      <path d="M78 28 L92 28 Q96 28 96 32 L96 46" fill="none" stroke="#6366F1" stroke-width="4" stroke-linecap="round"/>
+      <path d="M96 78 L96 92 Q96 96 92 96 L78 96" fill="none" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+      <path d="M46 96 L32 96 Q28 96 28 92 L28 78" fill="none" stroke="#22D3EE" stroke-width="4" stroke-linecap="round"/>
+      <!-- Center shutter lens -->
+      <circle cx="62" cy="62" r="18" fill="none" stroke="#F8FAFC" stroke-width="3"/>
+      <circle cx="62" cy="62" r="7" fill="#22D3EE"/>
+    </g>
+
+    <!-- Eyebrow label -->
+    <text x="234" y="128" fill="#22D3EE" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.2">
+      AGENT SKILL · V1.0.0
+    </text>
+
+    <!-- Title & Subtitle -->
+    <text x="232" y="182" fill="#F8FAFC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2">
+      promo-imagery-bot
+    </text>
+    <text x="234" y="224" fill="#CBD5E1" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="400">
+      Capture 10+ promo-ready screenshots from the real running app.
+    </text>
+
+    <!-- Pill tags -->
+    <g transform="translate(234, 252)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">
+      <rect x="0" y="0" width="140" height="30" rx="15" fill="#1E293B" stroke="#334155"/>
+      <text x="70" y="20" text-anchor="middle" fill="#22D3EE">SINGLE-SESSION</text>
+
+      <rect x="152" y="0" width="132" height="30" rx="15" fill="#1E293B" stroke="#334155"/>
+      <text x="218" y="20" text-anchor="middle" fill="#818CF8">10+ CAPTURES</text>
+
+      <rect x="296" y="0" width="124" height="30" rx="15" fill="#1E293B" stroke="#334155"/>
+      <text x="358" y="20" text-anchor="middle" fill="#FBBF24">STDLIB AUDIT</text>
+    </g>
+
+    <!-- Hairline inner border -->
+    <rect x="1" y="1" width="1198" height="358" rx="21" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="2"/>
+  </g>
+</svg>
